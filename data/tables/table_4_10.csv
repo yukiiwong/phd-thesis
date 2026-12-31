@@ -1,0 +1,11 @@
+﻿Data and horizon,Source,Overlap (%),Gap below 0.5 m (%),Generated minus shuffled overlap (pp) [95%]
+"inD, 5 s",SiteRSSM,17.81,23.7,"-0.04 [-0.24, +0.16]"
+share of scene views,"SiteRSSM, shuffled",17.85,–,
+,MTP,11.36,17.5,
+,Recorded,0.39,2.88,
+"Waymo, 2 s",CtRL-Sim,0.098,–,"-0.006 [-0.049, +0.032]"
+share of pairs,CTG++,0.048,–,"-0.021 [-0.057, 0.000]"
+,Recorded,0.006,–,
+"Waymo, 5 s",CtRL-Sim,0.354,1.51,"-0.063 [-0.141, +0.012]"
+share of pairs,CTG++,0.896,1.75,"-0.088 [-0.211, +0.058]"
+,Recorded,0.013,0.87,

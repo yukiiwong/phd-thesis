@@ -1,0 +1,151 @@
+﻿file,column,description
+ch3_conflicts.csv,conflict_id,Running number
+ch3_conflicts.csv,date,Observation day
+ch3_conflicts.csv,approach,Intersection approach of the following vehicle
+ch3_conflicts.csv,segment_start,Start of the video segment (local time)
+ch3_conflicts.csv,time_s,Seconds from the start of the segment to the minimum TTC
+ch3_conflicts.csv,lane_group,Lanes that discharge together (1 or 2)
+ch3_conflicts.csv,cycle_id,Signal cycle inferred from queue discharge; conflicts in one cycle and lane group form an episode
+ch3_conflicts.csv,follower_class,Class of the following vehicle
+ch3_conflicts.csv,leader_class,Class of the leading vehicle
+ch3_conflicts.csv,frames,Number of video frames of the interaction
+ch3_conflicts.csv,ttc_s,Minimum time-to-collision (s)
+ch3_conflicts.csv,mttc_s,Minimum modified time-to-collision with constant acceleration (s); empty if no collision is predicted
+ch3_conflicts.csv,drac_ms2,Maximum deceleration rate to avoid a crash (m/s2)
+ch3_conflicts.csv,gap_m,Net gap at the minimum TTC (m)
+ch3_conflicts.csv,speed_follower_ms,Speed of the follower (m/s)
+ch3_conflicts.csv,speed_leader_ms,Speed of the leader (m/s)
+ch3_conflicts.csv,acc_follower_ms2,Acceleration of the follower (m/s2)
+ch3_conflicts.csv,acc_leader_ms2,Acceleration of the leader (m/s2)
+ch3_conflicts.csv,volume_3min,Vehicles on the approach in the 3-minute window
+ch3_conflicts.csv,heavy_share,Share of trucks and buses in the window
+ch3_conflicts.csv,mean_speed_ms,Mean speed in the window (m/s)
+ch3_exposure_hours.csv,approach,Intersection approach
+ch3_exposure_hours.csv,hours,Observed hours
+ch3_episode_representatives.csv,pair,Pair of conflict measures
+ch3_episode_representatives.csv,episode,Episode number
+ch3_episode_representatives.csv,id_autoencoder,conflict_id retained by the rule Autoencoder
+ch3_episode_representatives.csv,id_deep_svdd,conflict_id retained by the rule Deep SVDD
+ch3_episode_representatives.csv,id_isolation_forest,conflict_id retained by the rule Isolation Forest
+ch3_episode_representatives.csv,id_mcd,conflict_id retained by the rule MCD
+ch3_episode_representatives.csv,id_max_z_baseline,conflict_id retained by the rule Max-z baseline
+ch3_episode_representatives.csv,id_rank_sum_baseline,conflict_id retained by the rule Rank-sum baseline
+ch3_episode_representatives.csv,id_standard_pot,conflict_id retained by the rule Standard POT
+ch3_crash_frequency_estimates.csv,pair,Pair of conflict measures
+ch3_crash_frequency_estimates.csv,rule,Rule that selects the representative of an episode
+ch3_crash_frequency_estimates.csv,model,Stationary or covariate-dependent scale
+ch3_crash_frequency_estimates.csv,prior,Prior of the shape parameter
+ch3_crash_frequency_estimates.csv,n_tail,Representatives above the timing threshold
+ch3_crash_frequency_estimates.csv,shape,Posterior mean of the shape parameter of the timing margin
+ch3_crash_frequency_estimates.csv,shape_lo,"Lower limit, 95% interval"
+ch3_crash_frequency_estimates.csv,shape_hi,"Upper limit, 95% interval"
+ch3_crash_frequency_estimates.csv,crashes_block,"Posterior median, crashes per year, block convention"
+ch3_crash_frequency_estimates.csv,crashes_block_lo,Lower limit
+ch3_crash_frequency_estimates.csv,crashes_block_hi,Upper limit
+ch3_crash_frequency_estimates.csv,crashes_obs,"Posterior median, crashes per year, observation-period scaling"
+ch3_crash_frequency_estimates.csv,crashes_obs_lo,Lower limit
+ch3_crash_frequency_estimates.csv,crashes_obs_hi,Upper limit
+ch3_crash_frequency_estimates.csv,p_zero,Posterior probability of a frequency of zero
+ch3_anomaly_configurations.csv,prior,Prior of the shape parameter
+ch3_anomaly_configurations.csv,pair,Pair of conflict measures
+ch3_anomaly_configurations.csv,rule,Selection rule
+ch3_anomaly_configurations.csv,setting,Hyperparameter that was changed
+ch3_anomaly_configurations.csv,value,Its value
+ch3_anomaly_configurations.csv,episodes,Number of episodes
+ch3_anomaly_configurations.csv,different_from_pot_pct,Episodes with another representative than Standard POT (%)
+ch3_anomaly_configurations.csv,shape,Posterior mean shape
+ch3_anomaly_configurations.csv,crashes_block,"Posterior median, crashes per year, block convention"
+ch3_anomaly_configurations.csv,crashes_block_lo,"Lower limit, 95% interval"
+ch3_anomaly_configurations.csv,crashes_block_hi,"Upper limit, 95% interval"
+ch3_rule_settings.csv,choice,Modelling choice that was varied
+ch3_rule_settings.csv,pair,Pair of conflict measures
+ch3_rule_settings.csv,rule,Selection rule
+ch3_rule_settings.csv,setting,"Value of the setting (seconds, quantile or share)"
+ch3_rule_settings.csv,episodes,Number of episodes
+ch3_rule_settings.csv,n_tail,Observations in the timing tail
+ch3_rule_settings.csv,shape,Posterior mean shape
+ch3_rule_settings.csv,crashes_block,"Posterior median, crashes per year, block convention"
+ch3_rule_settings.csv,crashes_block_lo,"Lower limit, 95% interval"
+ch3_rule_settings.csv,crashes_block_hi,"Upper limit, 95% interval"
+ch4_pairing_rank.csv,dataset,Data set
+ch4_pairing_rank.csv,horizon,Forecast horizon
+ch4_pairing_rank.csv,roster,Vehicle pairs
+ch4_pairing_rank.csv,variant,Model and sample arrangement
+ch4_pairing_rank.csv,arm,Native or re-paired samples
+ch4_pairing_rank.csv,mean,Estimate
+ch4_pairing_rank.csv,ci_lo,"Lower limit, 95% interval"
+ch4_pairing_rank.csv,ci_hi,"Upper limit, 95% interval"
+ch4_pairing_rank.csv,n_units,Resampled units (recordings or scenes)
+ch4_pairing_rank.csv,unit,Resampled unit
+ch4_scene_overlap.csv,panel,Panel or data set
+ch4_scene_overlap.csv,x,Horizon (s) or distance threshold (m)
+ch4_scene_overlap.csv,variant,Model and sample arrangement
+ch4_scene_overlap.csv,mean,Estimate
+ch4_scene_overlap.csv,ci_lo,"Lower limit, 95% interval"
+ch4_scene_overlap.csv,ci_hi,"Upper limit, 95% interval"
+ch4_scene_overlap.csv,n_units,Resampled units (recordings or scenes)
+ch4_interaction_cut.csv,panel,Panel or data set
+ch4_interaction_cut.csv,quantity,Quantity
+ch4_interaction_cut.csv,recording,"inD recording, or the mean over recordings"
+ch4_interaction_cut.csv,value,Value
+ch4_interaction_cut.csv,ci_lo,"Lower limit, 95% interval"
+ch4_interaction_cut.csv,ci_hi,"Upper limit, 95% interval"
+ch4_replay_horizon.csv,panel,Panel or data set
+ch4_replay_horizon.csv,x,Horizon (s) or distance threshold (m)
+ch4_replay_horizon.csv,variant,Model and sample arrangement
+ch4_replay_horizon.csv,mean,Estimate
+ch4_replay_horizon.csv,ci_lo,"Lower limit, 95% interval"
+ch4_replay_horizon.csv,ci_hi,"Upper limit, 95% interval"
+ch4_replay_horizon.csv,ci_defined,1 if an interval was computed
+ch4_replay_horizon.csv,n_units,Resampled units (recordings or scenes)
+ch4_frequency_excess.csv,panel,Panel or data set
+ch4_frequency_excess.csv,x,Horizon (s) or distance threshold (m)
+ch4_frequency_excess.csv,variant,Model and sample arrangement
+ch4_frequency_excess.csv,mean,Estimate
+ch4_frequency_excess.csv,ci_lo,"Lower limit, 95% interval"
+ch4_frequency_excess.csv,ci_hi,"Upper limit, 95% interval"
+ch4_frequency_excess.csv,n_units,Resampled units (recordings or scenes)
+ch4_frequency_horizon.csv,panel,Panel or data set
+ch4_frequency_horizon.csv,x,Horizon (s) or distance threshold (m)
+ch4_frequency_horizon.csv,variant,Model and sample arrangement
+ch4_frequency_horizon.csv,mean,Estimate
+ch4_frequency_horizon.csv,ci_lo,"Lower limit, 95% interval"
+ch4_frequency_horizon.csv,ci_hi,"Upper limit, 95% interval"
+ch4_frequency_horizon.csv,n_units,Resampled units (recordings or scenes)
+ch6_support_classes.csv,population,Decision examined
+ch6_support_classes.csv,cell,Model and inD recording
+ch6_support_classes.csv,n,Number of states
+ch6_support_classes.csv,native_support,Native support: an avoidance motion is among the five most probable tokens
+ch6_support_classes.csv,truncation,Truncation: avoidance motions rank below the five tokens but within the nucleus
+ch6_support_classes.csv,low_probability,Low probability: avoidance motions lie outside the nucleus
+ch6_support_classes.csv,vocabulary_gap,Vocabulary gap: no token preserves the option
+ch6_support_classes.csv,undetermined,Undetermined
+ch6_recoverability_status.csv,series,"Status at a decision, or first departure from the recoverable state"
+ch6_recoverability_status.csv,status,"R recoverable, M mixed, U unrecoverable, X not eligible"
+ch6_recoverability_status.csv,t_s,Decision time (s)
+ch6_recoverability_status.csv,count,Rollouts
+ch6_recoverability_status.csv,n_P1,Initially recoverable rollouts
+ch6_support_by_margin.csv,panel,tertile: by third of the braking margin; otherwise by recording
+ch6_support_by_margin.csv,group,Recording group
+ch6_support_by_margin.csv,bin_or_rec,Third of the margin (0 smallest) or inD recording
+ch6_support_by_margin.csv,num,States with native support
+ch6_support_by_margin.csv,den,States
+ch6_support_by_margin.csv,share_pct,Share (%)
+ch6_support_by_margin.csv,lo_or_pred,"Lower limit of the 95% interval, or predicted share (%)"
+ch6_support_by_margin.csv,hi,Upper limit of the 95% interval
+ch6_braking_by_margin.csv,panel,median: median deceleration (m/s2); otherwise share of steps above 1.5 m/s2
+ch6_braking_by_margin.csv,band,Braking margin (m)
+ch6_braking_by_margin.csv,n_smart,Generated steps
+ch6_braking_by_margin.csv,smart,Generated followers
+ch6_braking_by_margin.csv,n_human,Recorded steps
+ch6_braking_by_margin.csv,human,Recorded followers
+ch6_braking_by_margin.csv,dreq_smart,Deceleration needed to match the leader speed (m/s2)
+ch6_braking_by_margin.csv,idm_smart,Deceleration commanded by the intelligent driver model (m/s2)
+ch6_sensitivity_limits.csv,series,Quantity type
+ch6_sensitivity_limits.csv,limits,Braking and acceleration limits (m/s2)
+ch6_sensitivity_limits.csv,quantity,"Class, or token rank"
+ch6_sensitivity_limits.csv,num,States
+ch6_sensitivity_limits.csv,den,All pre-loss states
+ch6_sensitivity_limits.csv,share,Share
+ch6_sensitivity_limits.csv,lo,"Lower limit, 95% interval"
+ch6_sensitivity_limits.csv,hi,"Upper limit, 95% interval"

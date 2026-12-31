@@ -1,0 +1,8 @@
+﻿Rule,Not the timing maximum (%),Dominated selections (%),λ range over random seeds,Extremal index,λ median
+Standard POT,0.0,0.0,Deterministic,1.000,3.90
+Rank-sum baseline,2.3,0.0,Deterministic,1.000,3.73
+Max-z baseline,12.9,0.0,Deterministic,1.000,3.54
+iForest,10.6,5.7,3.38–4.05,0.947,3.45
+MCD,13.8,1.6,3.42–3.42,0.994,3.42
+Autoencoder,14.6,7.8,1.89–4.34,0.921,3.75
+Deep SVDD,20.7,44.3,0.52–2.84,0.859,2.84

@@ -1,0 +1,16 @@
+﻿,"Main (b = 3, a^+ = 1)",b = 6,a^+ = 2
+Rollouts,"8,256","8,256","8,256"
+Initial decision at 1.2 s,,,
+R (set P1),"3,267","5,572","4,114"
+Share of rollouts (%),"39.6 [35.3, 43.6]","67.5 [63.2, 71.8]","49.8 [45.3, 54.2]"
+M or U,252,49,326
+X,"4,737","2,635","3,816"
+First departure from R in P1,,,
+X,"2,563","3,060","2,711"
+M or U (loss),293,521,429
+Share of P1 (%),"9.0 [7.0, 11.1]","9.4 [7.5, 11.2]","10.4 [8.3, 12.7]"
+Of which U,169,377,187
+None (R at all decision times),411,"1,991",974
+Overlap after 1.2 s,,,
+P1 rollouts,436,857,524
+P1 rollouts with a loss,278,521,383

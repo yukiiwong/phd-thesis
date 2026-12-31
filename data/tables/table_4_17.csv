@@ -1,0 +1,6 @@
+﻿Conclusion,Typical use,Result on the data examined
+Where each vehicle will be,"Candidate coverage, occupancy",Supported; the difference between models depends on the scored law (0.29 or 0.06 m)
+"How close two vehicles come, beyond their marginals",Interaction-aware conflict forecasts,Not supported at 2 or 5 s; the native pairing is no better than a random one
+Whether a scene is physically consistent,Generated scenes as test cases,"Not supported for SiteRSSM (overlap in 17.8% of views against 0.4% recorded); about two thirds of the overlap could be removed by pairing, and about a third is fixed by the marginals"
+How often moderate conflicts occur,Conflict-rate estimates,"Supported at 2 s where the recorded data allow a test; at 5 s, too many approaches are reported, mainly by SiteRSSM and CtRL-Sim, and discarding overlapping samples does not repair this reliably"
+Event probabilities and the tail,"Risk of specific conflicts, extrapolation to crashes",Not testable with the recorded events available; the extrapolation is sensitive to the threshold

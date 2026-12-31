@@ -1,0 +1,4 @@
+﻿Notation,Description
+V,Traffic volume: number of vehicles tracked for at least 1 s in the approach section during the 3-minute window containing the conflict
+Prop_HV,Proportion of heavy vehicles (trucks and buses) among these vehicles
+S,Mean speed (m/s) of the moving vehicles (speed above 1 m/s) in the approach section during the 3-minute window

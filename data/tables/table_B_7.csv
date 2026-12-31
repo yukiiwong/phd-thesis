@@ -1,0 +1,10 @@
+﻿Outcome and threshold,Source,Excesses,φ_u,ξ,σ (m),End point (m)
+"inD clearance, 2 s, u = 5 m",Recorded,184,0.255,-0.28,2.16,-2.68
+,SiteRSSM,"4,155",0.240,-0.32,2.40,-2.41
+,MTP,"4,221",0.244,-0.27,2.31,-3.62
+"Waymo distance, 2 s, u = 6 m",Recorded,52,0.021,-1.00,3.12,2.88
+,CtRL-Sim,220,0.022,-0.90,2.97,2.70
+,CTG++,225,0.023,-0.57,2.51,1.63
+"Waymo distance, 5 s, u = 4 m",Recorded,35,0.0153,-1.00,1.16,2.84
+,CtRL-Sim,149,0.0163,-0.16,0.83,-1.23
+,CTG++,209,0.0229,-0.25,1.49,-1.95

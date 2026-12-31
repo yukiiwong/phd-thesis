@@ -1,0 +1,27 @@
+population,cell,n,native_support,truncation,low_probability,vocabulary_gap,undetermined
+first decision,"A, recording 25",305,282,21,0,2,0
+first decision,"A, recording 26",272,246,26,0,0,0
+first decision,"A, recording 27",191,172,19,0,0,0
+first decision,"B, recording 25",394,348,39,0,6,1
+first decision,"B, recording 26",347,308,36,0,3,0
+first decision,"B, recording 27",213,196,15,1,1,0
+first decision,"C, recording 25",275,243,32,0,0,0
+first decision,"C, recording 26",253,225,27,0,0,1
+first decision,"C, recording 27",158,144,14,0,0,0
+first decision,"D, recording 25",341,298,39,0,3,1
+first decision,"D, recording 26",310,276,33,1,0,0
+first decision,"D, recording 27",208,186,22,0,0,0
+first decision,Pooled,3267,2924,323,2,15,3
+last decision before a loss,"A, recording 25",11,7,2,0,2,0
+last decision before a loss,"A, recording 26",7,5,2,0,0,0
+last decision before a loss,"A, recording 27",11,6,5,0,0,0
+last decision before a loss,"B, recording 25",93,51,35,0,6,1
+last decision before a loss,"B, recording 26",60,34,21,1,4,0
+last decision before a loss,"B, recording 27",45,26,16,2,1,0
+last decision before a loss,"C, recording 25",7,6,1,0,0,0
+last decision before a loss,"C, recording 26",3,3,0,0,0,0
+last decision before a loss,"C, recording 27",5,4,1,0,0,0
+last decision before a loss,"D, recording 25",17,11,6,0,0,0
+last decision before a loss,"D, recording 26",22,12,9,0,1,0
+last decision before a loss,"D, recording 27",12,6,6,0,0,0
+last decision before a loss,Pooled,293,171,104,3,14,1

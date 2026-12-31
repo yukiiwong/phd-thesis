@@ -1,0 +1,45 @@
+﻿Section,Quantity,Value
+6.4,Frankenburg recordings and recorded hours in inD,12 of 33 recordings; 4.0 of 9.8 h
+,Pairs in the three development recordings,"92, 106 and 60 (258 in total)"
+6.4,Generated follower token among the five most likely on replay,"3,557 of 3,560 states"
+6.5.1,Recoverable at 1.2 s (P1),"3,267 of 8,256 rollouts; 39.6 [35.3, 43.6]"
+,Not in P1 at 1.2 s,"252 M or U; 4,737 X, of which 4,373 kinematically incompatible and 1,141 with a lateral excursion above 0.75 m (both reasons possible)"
+,Losses of recoverability in P1,"293; 9.0 [7.0, 11.1]; 169 complete (U), 124 partial (M)"
+,Timing of the losses,113 at 1.6 s; 214 by 2.4 s
+,P1 rollouts that first became X,"2,563 (78.5%), 2,532 of them through kinematic incompatibility"
+,P1 rollouts recoverable through 4.4 s,411
+,Body overlap after 1.2 s,"278 of 293 rollouts with a loss (94.9%); 158 of 2,563 that first became X (6.2%); none of 411 that stayed recoverable"
+,Initially recoverable under the alternative limits,67.5 with b = 6; 49.8 with a^+ = 2 m s⁻²
+6.6,Verified motion among the top five,"2,924 of 3,267 fork states (89.5); 171 of 293 pre-loss states (58.4)"
+,Classes before the 169 complete losses,truncation within the nucleus 104 (61.5); native support 47 (27.8); vocabulary gap 14 (8.3)
+,Partial losses (124),all after native support; drawn token passed the initial checks in all 124 and was the first verified token in 55; top-five check depended on the end of the speed interval in 88
+,Example state (Appendix C.6),"margin of at least 0.061 m at 1.2 s; only verified token ranked 574th of 2,048, probability 8.3 × 10⁻⁵ before the cutoff"
+,Candidates and top-5 upper bound (medians),172 tokens and 0.84 at the first decision; 26 tokens and 0.26 before a loss
+,Native-support pre-loss states (171),verified motion ranked first in 122; median probability of the highest-ranked verified token 0.083
+,Truncation within the nucleus (104 states),"candidates' total probability, median 0.011 (10th–90th percentiles 0.0007–0.073)"
+,Nucleus threshold of 0.95,verified motion admitted in 104 of the 107 truncation and low-probability states
+,Losses by model,model B 198 of 293; loss frequency 20.8 for B and 2.2–5.9 for the other models
+,"Verified motion among the top five, by model",88.5–91.1 at the fork state; 56.1 (B) to 86.7 (C) before a loss
+,Pairs contributing losses,84 of the 207 pairs represented in P1
+6.6,Braking limit b = 6 m s⁻²,"P1 5,572 rollouts; loss frequency 9.4; before a loss: vocabulary gap 13.2, native support 39.3, truncation within the nucleus 43.2"
+,Acceleration limit a^+ = 2 m s⁻²,"before a loss: vocabulary gap 0.2, native support 73.7"
+,Complete losses as a share of all losses,"58 (main limits), 72 (b = 6), 44 (a^+ = 2)"
+,Truncation within the nucleus among complete losses,59–62 under the three sets of limits
+,Relaxed displacement tolerance,10⁻³ m: a candidate in 2 of 14 pre-loss and 3 of 15 fork-state vocabulary gaps; 10⁻² m: in all of them
+6.7,"Loss frequency (development, held-out, training)","9.0, 9.4 and 9.9"
+,Native support before a loss,"58.4, 49.2 and 55.2; one held-out recording 41.0 of 105 states; 95% prediction interval for a further recording 47.4–63.3"
+,Native support by margin (cuts at 0.62 and 1.29 m),above 1.29 m: 88.6–92.4; at most 0.62 m: 9.9–18.4
+,Held-out share predicted from the development states,"49.7 [40.1, 59.3]; observed 49.2"
+,Reduction in the development loss rate after one further epoch,"2.9 [1.3, 4.5] percentage points with CAT-K and 2.6 [1.0, 4.3] with continued BC; difference between the two reductions 0.2 [−0.6, +1.1]"
+,Model B after one further epoch,20.8 before; 5.7 with CAT-K; 5.3 with continued BC
+,SceneStreamer,"1,582 of 2,064 runs inconsistent with the limits at 1.5 s; of 422 initially recoverable runs, 396 left the analysis before a loss and 4 lost recoverability"
+6.7,Look-back to the last native-support state,"77, 66 and 197 cases; median margin 2.31–2.46 m; median braking 0.41–0.47 over the next 0.4 s; margin reduced by about 2 m"
+,"Moving followers, median braking by margin",8 m or more: 0.40–0.50; 2–4 m: 0.81–0.86
+,Moving followers below 1 m of margin,"0.90 [0.83, 0.98] (development), 0.79 [0.68, 0.97] (held-out), 0.86 [0.79, 0.92] (training); median d_req 2.2–2.3; median IDM command 3"
+,Steps braking above 1.5 m s⁻²,"SMART, three recording groups pooled: 0.2–1.4% across the margin bands of Figure 6.5b; SceneStreamer 34.1% of moving steps, with six moving steps below 1 m"
+,"After CAT-K and continued BC, below 1 m",0.95 and 0.98
+,"Recorded followers, 1–2 m of margin",median 1.90 against 0.88 for SMART; 30 recorded steps from 16 pairs
+6.8,Overlaps in P1 development runs,278 of 436 after a loss of recoverability; 158 after the follower had left the test conditions
+,Vocabulary gaps with b = 6 m s⁻²,12–13% of pre-loss states in each recording group
+,Highest-ranked verified token where the cutoff excluded every verified motion,median probability 0.0072 in 107 development states
+6.8,SMART simulations and loss frequency,"29,888 simulations; 9.0–9.9 in the three recording groups"

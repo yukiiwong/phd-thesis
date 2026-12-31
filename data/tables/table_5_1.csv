@@ -1,0 +1,4 @@
+﻿Dataset,Regime,Rec.,Conflict obs.,TTC margin / μ_GPD (s),TTC margin / ξ,TTC margin / σ,DRAC margin / μ_GPD,DRAC margin / ξ,DRAC margin / σ,α,P_nc,Contact rate
+TGSIM,Arterial,1,154 593,2.62,-0.476,1.25,1.71,+0.164,1.02,0.777,6.93×10⁻⁴,2.50×10⁻²
+exiD,Merge/exit,93,2 414 204,4.79,-0.372,1.67,3.27,-0.526,2.91,0.999,4.36×10⁻⁵,9.96×10⁻⁴
+highD,Motorway,60,3 643 358,8.37,-0.345,2.82,2.89,-0.309,2.22,0.978,7.05×10⁻⁶,3.92×10⁻⁵

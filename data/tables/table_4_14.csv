@@ -1,0 +1,12 @@
+﻿Data and horizon,Event,Recorded blocks,Recorded,SiteRSSM / CtRL-Sim,MTP / CTG++,Result
+"inD, 2 s",Clearance ≤ 2 m,9,1.72,1.97,1.94,Not tested
+,Clearance ≤ 5 m,30,16.84,17.11,16.78,Reproduced
+,Clearance ≤ 8 m,46,41.26,41.55,41.20,Reproduced
+,TTC < 4 s,20,7.25,7.53,7.16,Reproduced
+"Waymo, 2 s",Distance ≤ 5 m,17,3.39,3.67,3.42,Not tested
+,Distance ≤ 6 m,31,4.39,4.60,4.79,Reproduced
+,Distance ≤ 8 m,69,20.50,20.48,18.71,Reproduced
+"Waymo, 5 s",Distance ≤ 4 m,22,3.53,4.71,4.95,CTG++ too high
+,Distance ≤ 5 m,35,7.26,8.33,7.62,Reproduced
+,Distance ≤ 6 m,43,8.48,10.32,9.50,CtRL-Sim too high
+,Distance ≤ 8 m,66,22.92,25.96,23.39,CtRL-Sim too high

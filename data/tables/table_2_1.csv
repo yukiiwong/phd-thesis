@@ -1,0 +1,7 @@
+﻿Type,Examples,Source of dependence between the futures
+Marginal predictors,"MultiPath (Chai et al., 2020), Wayformer (Nayakanti et al., 2023), MTP-GO (Westny et al., 2023a)",None beyond the shared history; vehicles are combined independently
+Shared latent variable or scene mode,"Implicit latent variable model (Casas et al., 2020), AgentFormer (Yuan et al., 2021), Scene Transformer (Ngiam et al., 2022)",One latent sample or mode index applies to all agents
+Conditional factorisation,"M2I (Sun et al., 2022), MotionLM (Seff et al., 2023), Trajeglish (Philion et al., 2024)","One agent is generated conditionally on others, in full or step by step"
+Diffusion over the scene,"MotionDiffuser (Jiang et al., 2023), CTG++ (Zhong et al., 2023)",All trajectories are denoised together
+Step-wise simulation,"TrafficSim (Suo et al., 2021), SMART (Wu et al., 2024), CtRL-Sim (Rowe et al., 2025)",Generated states of the other agents enter the input of the next step
+Recurrent latent world model,"TrafficBots (Zhang et al., 2023), SiteRSSM (Chapter 4)",Latent states of the agents are updated with messages from generated neighbours

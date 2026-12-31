@@ -1,0 +1,7 @@
+﻿Scenario,Traffic,Veh.,Confl. steps (%),Min. TTC (s)
+Overtaking (principal),IDM/MOBIL,9,22,0.54
+Overtaking (critical),IDM/MOBIL,13,63,0.00
+Wide four-lane,Traffic Mgr.,41,5,2.69
+On-ramp merge,Traffic Mgr.,3,7,2.86
+Signalised right turn,Traffic Mgr.,6,39,0.00
+Multi-lane roundabout,Traffic Mgr.,4,21,1.30

@@ -1,0 +1,11 @@
+﻿Parameter,Mean,5th–95th percentile
+IDM,,
+Free-flow speed (m s⁻¹),12.44,9.69–15.29
+Desired headway (s),1.35,0.77–1.95
+Jam spacing (m),2.03,1.23–2.81
+Maximum acceleration (m s⁻²),1.44,0.92–2.15
+Comfortable deceleration (m s⁻²),2.15,1.54–2.93
+MOBIL,,
+Politeness,0.35,0.10–0.60
+Acceleration threshold,0.15,0.02–0.28
+Safe deceleration,4.01,2.68–5.35

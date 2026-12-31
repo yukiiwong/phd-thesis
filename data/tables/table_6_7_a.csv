@@ -1,0 +1,16 @@
+﻿(a) SMART-BC models A–D by recording group / Recordings,(a) SMART-BC models A–D by recording group / Development,(a) SMART-BC models A–D by recording group / Held out,(a) SMART-BC models A–D by recording group / Training
+Pairs,258,178,506
+Rollouts analysed,"8,256","5,440","16,192"
+"P1, recoverable at 1.2 s","3,267","1,899","6,566"
+Share of rollouts (%),"39.6 [35.3, 43.6]","34.9 [30.2, 39.6]","40.6 [37.7, 43.6]"
+"P2, losses",293,179,652
+Share of P1 (%),"9.0 [7.0, 11.1]","9.4 [6.9, 12.1]","9.9 [8.3, 11.6]"
+Partial / complete loss,124 / 169,61 / 118,256 / 396
+Range over models (%),2.2–20.8,3.6–18.3,3.4–20.9
+Pre-loss states (%),,,
+Native support,"58.4 [52.4, 64.0]","49.2 [39.7, 58.0]","55.2 [50.8, 59.9]"
+Truncation (nucleus),"35.5 [30.1, 41.1]","45.3 [37.2, 53.3]","41.4 [37.0, 45.6]"
+Low probability,1.0,1.7,1.2
+Vocabulary gap,"4.8 [2.0, 8.1]","3.9 [1.0, 7.5]","1.7 [0.6, 3.1]"
+Undetermined,0.3,0.0,0.5
+IDM stays recoverable,"3,267 of 3,267","1,899 of 1,899","6,566 of 6,566"

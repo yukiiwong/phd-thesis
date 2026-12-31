@@ -1,0 +1,7 @@
+﻿Cleaning,Removed,Artefacts retained,Plausible TTC < 0.5 s,TTC < 0.1 s retained,"u_X (s), quantile","ξ_MTTC, primary","λ, primary","λ, wide (P(λ = 0))"
+Frame-level DRAC ≤ 10 and passing check (primary),995,707,90,4,-0.76 (0.94),-0.488,3.90,0 (0.87)
+No cleaning,0,994,94,171,-0.62 (0.95),-0.493,53.02,8.91 (0.00)
+Interaction-level DRAC 10 and passing check,"1,101",691,68,3,-1.25 (0.76),-0.467,2.61,2.23 (0.00)
+Isolation Forest on track-quality features,"1,101",724,85,127,-0.75 (0.94),-0.487,43.40,9.04 (0.00)
+Minimum Covariance Determinant on track-quality features,"1,101",876,89,133,-0.72 (0.94),-0.490,45.53,8.84 (0.00)
+Passing check and Isolation Forest,"1,101",702,91,131,-0.66 (0.95),-0.490,43.47,8.44 (0.00)

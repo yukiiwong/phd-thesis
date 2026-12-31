@@ -1,0 +1,8 @@
+﻿Configuration,Coll. (%) ↓,Coll. /km ↓,Route (%) ↑,Lane (%) ↓
+Reference,22.5,3.30,62.8,7.4
+Frank copula,25.4,3.72,59.6,9.1
+Fixed quantile (0.90),30.8,4.61,54.2,11.6
+Both weights 1,29.7,4.38,52.1,12.0
+Both weights 10,27.6,4.02,56.4,10.5
+Restricted field of view,31.5,4.73,50.8,14.7
+Dropped path cues (p = 0.2),38.7,5.96,41.3,23.8

@@ -1,0 +1,4 @@
+﻿Model,minADE K = 8,minFDE K = 8,"FDE, largest weight","FDE, medoid"
+"SiteRSSM, corrected",0.640,1.634,5.788,4.451
+"Causal MTP, selected by minADE",0.471,1.119,4.358,4.131
+"Causal MTP, selected by top-1 ADE",0.621,1.674,3.938,3.912

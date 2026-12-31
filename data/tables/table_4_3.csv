@@ -1,0 +1,5 @@
+﻿Layer,Quantity,Reference,Evidence for the stronger conclusion
+Single vehicle,"Energy score, displacement error","Other model, same scored law",Lower score on the law that will be used
+Vehicle pair,CRPS of the minimum distance,"Same paths, other pairing","Positive pairing gain, rank below 0.5"
+Scene,Share of scenes with overlap,"Same paths, samples shuffled",Fewer overlaps than after shuffling
+Events and tail,Frequency below a threshold,Recorded frequency,Agreement with at least 20 recorded blocks

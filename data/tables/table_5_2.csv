@@ -1,0 +1,13 @@
+﻿Component,Setting
+BEV input,"128×128×3 RGB composite; road, route, waypoints and vehicle footprints"
+BEV coverage,32×32 m; 12 m ego offset; 10 Hz
+Control,15 discrete actions; repeat 1; 0.1-s simulation tick
+Interaction radius,50 m
+No-conflict storage,"Raw TTC +∞, DRAC 0; safety target (0,0); logged TTC cap 10 s"
+POT candidate grid,"15 equally spaced quantiles, 0.70–0.95"
+Stability rule,Relative tolerance 0.25 for ξ and σ−ξμ_GPD against highest admissible candidate; no consecutive run length
+Sample requirement,500 buffered conflicts; at least 50 marginal and 50 joint exceedances
+Refit interval,2000 environment steps
+Risk tolerance,ρ = 0
+Risk coefficients,"w_evt,env = 3.0; w_evt,imag = 3.0"
+Conflict indicator,"Planar formulation of Section 5.3, lateral-overlap test applied"

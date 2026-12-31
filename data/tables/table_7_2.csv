@@ -1,0 +1,6 @@
+﻿Use,Requirement,Reference,Present results
+Warning of an imminent conflict between two vehicles,Correct joint distribution of the two paths,Random recombination of the same paths; product of the marginals,No gain from joint generation at 2 or 5 s
+Estimate of conflict rates at a site,Correct frequency and conditional severity,"Recorded rates, separated into closing share and severity",Adequate for moderate conflicts over 2 s; not for severe ones or longer horizons
+Extrapolation to crashes,Correct tail and enough recorded events to test it,Counted frequencies in the generated data; sensitivity to threshold and prior,Not testable with the recordings available
+Training of a driving policy,A signal that improves the outcome of the policy,Runs with the same seeds without the signal; fixed-policy test,Improvement during training; fixed-policy test outstanding
+Test of an automated vehicle among simulated road users,Response while avoidance is still possible,Immediate braking; car-following rule from the same state,Avoidance lost in about one in ten recoverable runs; weak braking at small margins

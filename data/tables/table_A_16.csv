@@ -1,0 +1,11 @@
+﻿Screen (records removed by score),Removed,Tail artefacts,Tail plausible,"λ, primary","λ, wide (P(λ = 0))"
+No additional screening (baseline),0,80,150,"3.90 [0.56, 11.00]",0 (0.87)
+"Geometry, top 1%",125,77,154,"3.26 [0.39, 10.39]",0 (0.75)
+"Geometry, top 2.5%",312,76,152,"3.72 [0.46, 11.53]",0 (0.70)
+"Geometry, top 5%",625,85,178,"3.41 [0.36, 11.09]",0.001 (0.47)
+"Geometry, top 10%","1,249",72,145,"2.79 [0.17, 10.82]",0.05 (0.29)
+"Track quality + geometry, top 2.5%",312,79,155,"3.55 [0.40, 10.72]",0 (0.69)
+"Track quality + geometry, top 5%",625,76,160,"3.79 [0.50, 11.78]",0 (0.59)
+"Track quality, top 2.5%",312,80,154,"3.93 [0.60, 11.81]",0 (0.77)
+"Track quality, top 5%",625,80,154,"4.04 [0.57, 12.01]",0 (0.75)
+All labelled artefacts removed (reference),707,0,176,"4.81 [0.84, 13.09]",0 (0.72)

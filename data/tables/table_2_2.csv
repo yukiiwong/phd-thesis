@@ -1,0 +1,5 @@
+﻿Topic,Usual evaluation,What it leaves open,Comparison in the thesis
+Risk from recorded conflicts (Chapter 3),Accuracy of the final crash estimate,Which step an anomaly score improves,"Four roles on the same data, against changes in cleaning, exposure, prior and episodes"
+Generated futures (Chapter 4),"Displacement errors, collision rates, realism scores",Whether a result comes from the paths or from their combination,The same samples with their pairing changed
+Policy learning (Chapter 5),"Return, or cost from the environment",Effect of graded severity on imagined trajectories,Matched training runs with and without the severity signal
+Avoidance in simulation (Chapter 6),Conflict and collision counts,Whether a response was still possible and where it was lost,The same state with other choices of the simulator and with a rule-based follower

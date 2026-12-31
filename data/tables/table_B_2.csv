@@ -1,0 +1,8 @@
+﻿Quantity,Messages removed,Messages from another branch
+minADE,"+0.060 [+0.051, +0.069] m",+0.06%
+minFDE,"+0.134 [+0.101, +0.169] m",-0.10%
+Spread of the branches,"+0.138 [+0.126, +0.149] m",–
+Overlap as generated,"+2.55 [+1.57, +3.53] pp","−0.28 [−0.76, +0.20] pp"
+Overlap after shuffling,"+2.43 [+1.57, +3.31] pp",–
+Deviation of the speed,"0.607 [0.549, 0.664] m s⁻¹","0.222 [0.212, 0.231] m s⁻¹"
+Deviation of the distance to the lane centre,"0.282 [0.257, 0.308] m","0.163 [0.154, 0.172] m"

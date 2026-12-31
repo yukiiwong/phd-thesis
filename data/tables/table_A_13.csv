@@ -1,0 +1,7 @@
+﻿Pair,Day,"λ, conventional, primary","λ, seven rules, primary","λ, conventional, wide (P(λ = 0))","Largest λ of the other rules, wide","Dominated, AE / Deep SVDD (%)"
+MTTC–DRAC,1,"4.84 [0.35, 16.36]",2.89–4.84,0 (0.74),Deep SVDD 0.14,33 / 44
+,2,"8.29 [0.91, 25.04]",3.63–8.29,0.02 (0.40),Autoencoder 3.57,52 / 37
+,Both,"3.90 [0.56, 11.00]",2.84–3.90,0 (0.87),None,8 / 44
+TTC–DRAC,1,"19.88 [6.98, 41.03]",8.34–19.88,0 (0.59),Autoencoder 0.30,29 / 40
+,2,"25.36 [9.89, 49.73]",15.25–25.36,0.004 (0.48),Autoencoder 0.02,10 / 39
+,Both,"19.01 [9.31, 32.48]",9.93–19.01,0 (0.92),None,15 / 40

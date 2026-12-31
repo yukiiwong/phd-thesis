@@ -1,0 +1,5 @@
+﻿Model,K = 4,K = 8
+"SiteRSSM, earlier implementation",0.5149 / 1.4312,0.3996 / 1.0421
+"MTP-GO, training run 1",0.4942 / 1.5037,0.3897 / 1.1700
+"MTP-GO, training run 2",0.4891 / 1.4653,0.3794 / 1.1185
+"MTP-GO, training run 3",0.4681 / 1.4290,0.3738 / 1.1133

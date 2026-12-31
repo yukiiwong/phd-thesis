@@ -1,0 +1,6 @@
+﻿Sample,Size,Outcome,Section
+"inD, scenes over 5 s","2,784 views of 2,579 origins, 12 recordings","Position, path, overlap of vehicles","4.3, 4.4.2"
+"inD, leader and follower over 2 s","722 origins, 90 vehicle pairs","Minimum longitudinal clearance, time-to-collision","4.4.1, 4.5"
+"inD, nearby pairs over 5 s","5,036 pairs, 12 recordings",Minimum centre distance,"4.4.1, 4.5"
+WOMD over 2 s,"2,493 pairs, 81 scenes","Minimum centre distance, overlap","4.4, 4.5"
+WOMD over 5 s,"2,281 pairs, 81 scenes","Minimum centre distance, overlap","4.4, 4.5"

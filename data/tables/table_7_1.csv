@@ -1,0 +1,5 @@
+﻿Chapter,Adequate quantity,What it left open,Quantity that settled the question
+3,Fit of the tail model; stable ranking of observations,Whether the selected observations are severe and physically plausible,Physical plausibility rules; exposure and prior sensitivity
+4,Forecast score of each vehicle,Whether the paths of two vehicles belong together,Comparison with recombined paths of the same vehicles
+5,Severity score of imagined states,Whether the policy itself becomes safer,Collisions and progress in matched training runs; tests with fixed weights remain to be done
+6,Total rate of short time-to-collision or of collisions,Whether the encounter could still have been avoided,Separate layers of the rate; recoverability and action support

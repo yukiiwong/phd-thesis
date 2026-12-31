@@ -1,0 +1,8 @@
+﻿Generator,Type,Dependence between vehicles,K,Data
+SiteRSSM,Recurrent latent world model,Messages between equal branches at every step,8,inD
+MTP,Multimodal predictor,None,8,inD
+CtRL-Sim,Return-conditioned autoregressive simulator,Generated states enter the next step,4,WOMD
+CTG++,Scene-level diffusion,Joint denoising of all vehicles,4,WOMD
+SMART,Token model,Generated tokens enter the next step,4,inD
+SceneStreamer,Autoregressive scene model,One token sequence for the scene,12,WOMD
+Prefix-conditioned world model,Generative world model,Joint and non-joint version,8,inD

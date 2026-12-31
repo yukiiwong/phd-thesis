@@ -1,0 +1,13 @@
+﻿,First state,Second state
+"Follower margin at 1.2 s, m^min to m^max (m)",0.105 to 0.721,0.061 to 0.722
+"SMART, model A, 2,048 tokens",,
+Tokens in the outer set,0,1
+Class at 1.2 s,Vocabulary gap,Truncation (nucleus)
+Rank and full probability of the witness,–,574; 8.3 × 10⁻⁵
+Next decision after forcing the witness,–,M at 1.6 s; vocabulary gap
+"SceneStreamer, 1,089 actions",,
+"Recoverable actions, full vocabulary",4,3
+"Recoverable actions, native top-p set",0 of 43,0 of 26
+Rank of the first recoverable action,128,331
+Full probability of recoverable actions,6.8 × 10⁻⁵,1.1 × 10⁻⁷
+Top-p needed to retain the first one,0.9974,0.99999

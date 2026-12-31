@@ -1,0 +1,9 @@
+﻿Pair,Copula,Parameters,Log-likelihood,AIC,ΔAIC,Estimate(s)
+MTTC–DRAC,Galambos,1,-265.46,532.91,0.00,1.2598
+,Hüsler–Reiss,1,-267.08,536.15,3.24,1.7495
+,Logistic,1,-267.32,536.65,3.74,0.5056
+,Asymmetric logistic,3,-267.32,540.65,7.74,0.5056; 1.0000; 1.0000
+TTC–DRAC,Hüsler–Reiss,1,-282.49,566.97,0.00,2.0140
+,Galambos,1,-287.17,576.33,9.36,1.4741
+,Logistic,1,-293.24,588.48,21.51,0.4572
+,Asymmetric logistic,3,-293.24,592.48,25.51,0.4572; 1.0000; 1.0000

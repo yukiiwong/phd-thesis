@@ -1,0 +1,9 @@
+﻿Modelling choice,Annual crash frequency,Ratio
+Shape prior (truncation of ξ),0–3.92,-
+Exposure convention,3.90-418,×107
+Covariates of the scale,1.36–7.36,×5.4
+Timing threshold,2.46–4.52,×1.8
+Episode definition,1.39–12.93,×9.3
+Data cleaning,3.90–53.02,×13.6
+Representative-selection rule,2.84–3.90,×1.4
+Anomaly-score configuration,0.52–4.44,×8.5

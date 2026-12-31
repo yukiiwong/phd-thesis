@@ -1,0 +1,4 @@
+﻿Event,NHTSA class,Trigger (m),Dur. (s),Brake,Probability / Default,Probability / Critical
+Lead brake,Lead decel.,12.0–30.0,0.8–2.0,0.6–1.0,0.50,1.00
+Cut in,Lane change,8.0–22.0,1.5–3.0,n/a,0.40,1.00
+Stopped vehicle,Lead stopped,35–70 past target,Episode,1.0,0.25,0.60

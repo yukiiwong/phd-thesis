@@ -1,0 +1,24 @@
+﻿Method,Setting,Primary value (evaluated alternatives)
+iForest,Number of trees,"150 (evaluated 50, 100, 200, 250)"
+,Maximum sample fraction,"0.8 (evaluated 0.5, 1.0)"
+,Maximum feature fraction,"0.7 (evaluated 0.5, 1.0)"
+,Random seed,"42 (evaluated 11, 23, 73, 101)"
+,Score,"Isolation score, Equation 3.11"
+MCD,Support fraction,"scikit-learn default (evaluated 0.55, 0.70, 0.85)"
+,Random seed,"42 (evaluated 11, 23, 73, 101)"
+,Score,"Robust squared Mahalanobis distance, Equation 3.12"
+Autoencoder,Hidden layers,"64, 32, 16, 32, 64 (bottleneck evaluated 1, 2, 8, 24)"
+,Activation / loss / optimizer,ReLU / mean squared error / Adam
+,Epochs,"50 (evaluated 30, 100)"
+,Batch size / training share,32 / random 90% of observations
+,Weight penalty,"0 (evaluated 10⁻⁴, 10⁻³)"
+,Random seed,"42 (evaluated 11, 23, 31, 57, 73, 89, 101, 137, 211)"
+,Score,Squared reconstruction error
+Deep SVDD,Layers,"128, 64, 32 (output width evaluated 16, 64)"
+,Dropout,"0.20 (evaluated 0.0, 0.1)"
+,Epochs,"20 (evaluated 10, 40)"
+,Bias terms,None (variant with bias terms evaluated)
+,Random seed,"42 (evaluated 11, 23, 31, 57, 73, 89, 101, 137, 211)"
+,Score,Squared distance to the fixed centre
+Rank-sum,Score,Sum of within-episode ranks of timing severity and DRAC
+Max-z,Score,Maximum of standardised timing severity and DRAC
