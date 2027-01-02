@@ -151,11 +151,14 @@ a.solid.go { display: inline-block; text-decoration: none; margin-top: .4rem; }
 .said { margin: 1.3rem 0 1.1rem; padding: 0; } .said p { font-size: 1.22rem; line-height: 1.4; font-style: italic; margin: 0 0 .35rem; } .said footer { font: 14.5px/1.5 var(--sans); color: var(--muted); }
 .zh, .said .zh { font: normal 15.5px/1.6 'Noto Serif SC', 'Songti SC', 'Microsoft YaHei', SimSun, serif; color: var(--muted); }
 .rejected .small { display: inline-block; margin-top: .15rem; } .rejected tbody td { width: 38%; }
-.beliefs { list-style: none; margin: 1.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3.2rem; }
-.beliefs li { border-top: 1px solid var(--line); padding: 1.1rem 0 1.3rem; } .beliefs h3 { font-size: 1.2rem; margin: 0 0 .5rem; } .beliefs p { margin-bottom: .5rem; }
+.beliefs { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.6rem; }
+.beliefs li { border-top: 1px solid var(--line); padding: 1.1rem 0 1.3rem; } .beliefs h4 { font: 600 1.14rem/1.35 var(--serif); margin: 0 0 .5rem; } .beliefs p { margin-bottom: .5rem; font-size: 1rem; } h3.group { font-size: 1.05rem; margin: 2rem 0 0; color: var(--accent); }
+.closing { margin: 2.6rem 0 0; padding: 1.8rem 0 0; border-top: 1px solid var(--line); max-width: 42rem; } .closing p { font-size: 1.15rem; margin: 0 0 1.2rem; } .closing .zh { display: block; margin-top: .3rem; }
+.note-stop.note-stop { padding-bottom: 2.2rem; } .route > .note-stop::before { width: 9px; height: 9px; left: -2.72rem; background: var(--accent); border-width: 2px; } .route > .note-stop h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.route figure { margin: 1.1rem 0 1rem; } .said.end { margin: 0 0 1rem 2.8rem; max-width: 40rem; }
 @media (max-width: 800px) {
   .route > li { grid-template-columns: minmax(0, 1fr); } .sketch { max-width: 17rem; margin-top: 0; } .route { padding-left: 2rem; } .route > li::before { left: -2rem; }
-  .beliefs { grid-template-columns: minmax(0, 1fr); } .rejected tbody td { width: auto; } .rejected tbody td + td { margin-top: .5rem; }
+  .beliefs { grid-template-columns: minmax(0, 1fr); } .rejected tbody td { width: auto; } .rejected tbody td + td { margin-top: .5rem; } .route > .note-stop::before { left: -1.92rem; } .said.end { margin-left: 0; }
 }
 
 /* the four studies on the homepage */
